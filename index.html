@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
+    <title>IMC.COM</title>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>IMC +- ÍNDICE DE MASSA CORPORAL </h1>
+        </header>
+        <div class="caixa">
+            <h2>IMC</h2>
+            <br><br>
+            NOME : <input type="text" id="nome" placeholder="ESCREVA SEU NOME COMPLETO" required autofocus>
+            <br><br>
+            IDADE : <input id="idade" type="number" min="0" max="130" required >
+            <br><br>
+            PESO : <input id="peso" type="number" placeholder="EXEMPLO : 55.5">
+            <br><br>
+            ALTURA : <input id="altura" type="number" placeholder="EXEMPLO : 55.5">
+            <br><br>
+            <button id="buttonE">SUBMIT</button>
+            <br><br><br>
+            <div class="caixa2">
+                IMC : <div class="resultado">0</div> <div class="mensagem">MENSAGEM </div>
+            </div>
+        </div>
+    </div>
+
+
+    <script src="index.js"></script>
+
+</body>
+</html>
